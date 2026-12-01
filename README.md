@@ -1,35 +1,26 @@
-# Intención de abandono en estudiantes de pregrado de La Paz
+# Intención de abandono La Paz ACA 2
 
-Autor del proyecto: Jhonathan Holguin Rivera. Especialización en Analítica de Datos, CUN.
+Autor: Jhonathan Holguin Rivera. Especialización en Analítica de Datos, CUN.
 
-## Objetivo del ACA 1
-Caracterizar las condiciones sociodemográficas, socioeconómicas y de experiencia académica mediante preparación y EDA de la encuesta pública de 2025. Se mantienen tres dimensiones ordinales de intención de abandono. No se mide deserción efectiva ni se entrena un predictor.
+## Objetivo
+Examinar asociaciones de las dimensiones de intención de abandono y comparar internamente modelos que estiman sus cinco niveles. No se observa abandono efectivo ni existe seguimiento de matrícula.
 
-## Cómo reproducir
-1. Abrir `notebooks/ACA1_Holguin_Rivera.ipynb` en Colab o Jupyter.
-2. Descargar el ZIP original de https://data.mendeley.com/datasets/kxgrpy8sfp/2. En Colab, cargarlo cuando la celda de adquisición lo solicite. En ejecución local, guardarlo como `data/raw/student_retention_dataset_lapaz_2025.zip`.
-3. Ejecutar todas las celdas en orden desde un entorno limpio. Los resultados se crean en `results/`. Fuera de Colab, instalar `requirements.txt` y usar Jupyter o `python ejecutar_aca1.py`.
-4. Verificar que el SHA-256 coincida con la ficha. Las aserciones detienen la ejecución si la fuente cambia.
+## Datos y reproducción
+Fuente Correa (2026), Mendeley Data V2: https://doi.org/10.17632/kxgrpy8sfp.2, licencia CC BY 4.0. El ZIP no se redistribuye. Descargarlo y colocarlo sin descomprimir en data/raw/. La huella verificada consta en source_manifest.json. Si difiere, detenerse y revisar versión o reempaquetado; no sustituir el hash sin documentar el motivo.
+
+Instalar `python -m pip install -r requirements.txt` y ejecutar `python ejecutar_aca2.py` desde la raíz. Alternativa: abrir notebooks/ACA2_Holguin_Rivera.ipynb en Colab y seguir sus celdas. La preparación histórica se puede regenerar con ejecutar_aca1.py; sus microdatos resultantes son locales.
+
+## Diseño
+M0, M1 y M2 por dimensión, convergencia, VIF completo y diagnóstico de pendientes comunes entre cuatro umbrales mediante Wald sandwich por participante. Predictores académicos modelados por punto. Comparación auxiliar de nueve clasificadores con prueba estratificada 20 %, validación anidada externa 5 × 2, interna de tres pliegues y cuatro configuraciones por modelo entrenable. La referencia fija está exenta. Semilla 20261024. Selección de variables, escalado e ingeniería dentro de Pipeline. Mejor modelo elegido por CV, no por prueba. Dos variables creadas: diferencia de satisfacción y oportunidades, e interacción de primera generación y arriendo. La ablación retira conjuntamente ingeniería y selección.
+
+## Resultados y límites
+results/tables contiene resultados agregados, métricas por partición, espacios y mejores parámetros, advertencias y ablación. results/experiments.csv registra cada ajuste final del procedimiento o corrida de evaluación; cada búsqueda representa sus ajustes internos y no una fila por cada combinación candidata. La muestra completa fue explorada en ACA1: la prueba es interna, no externa. Las métricas son modestas; no permiten proponer alertas individuales. M1 académico mostró señal nominal de heterogeneidad entre umbrales. Las advertencias de convergencia de L1 y MLP se mantienen visibles. El AIC de modelos ordinales no se compara con el F1 de clasificadores.
 
 ## Entorno
-Los resultados publicados se generaron en Google Colab con Python 3.13.18. Las versiones de las librerías están registradas en requirements.txt y results/environment.json. Se utilizó la semilla 20261024. Para reproducir el análisis completo se requiere el archivo original de la fuente.
-
-## Datos y resultados
-La copia procesada se guarda en `data/processed/`. Los diccionarios, ficha, controles ETL, correlaciones, VIF, subgrupos, sensibilidad y protocolo están en `results/tables/`. Las figuras se entregan en PNG de 300 dpi y SVG. Las cifras del documento deben provenir de estas salidas. `results/resumen_ejecucion.json` resume los controles.
-
-## Límites
-Muestra de encuesta, sin seguimiento de matrícula. Las puntuaciones 4–5 son un resumen exploratorio y no un umbral validado. Pearson y VIF sobre puntuaciones ordinales son diagnósticos de sensibilidad. Las pruebas confirmatorias están previstas para fases posteriores. La copia procesada reduce detalle personal, pero no cuenta con certificación formal de anonimización. No publicar el original ni datos individuales de grupos pequeños.
-
-## Estado de entrega
-El repositorio contiene el cuaderno ejecutado en Google Colab, la base procesada, los diccionarios, las tablas y las figuras del ACA 1. Está pendiente publicar la versión v0.1 y consolidar el documento académico final.
+Ver results/environment_aca2.json y requirements.txt. Los resultados se generaron en CPU en el entorno registrado. Los tiempos corresponden a búsqueda y ajuste completos por pliegue; la duración de cada candidato no se registra separadamente. No se acredita una ejecución en Colab por incluir este archivo: el autor debe ejecutarlo y revisar las salidas. El cuaderno se entrega sin salidas individuales ni microdatos.
 
 ## Licencias y citas
-Datos: Correa, C. (2026), Mendeley Data, versión 2, https://doi.org/10.17632/kxgrpy8sfp.2, licencia CC BY 4.0. Código propio: licencia MIT. Consultar DATA_LICENSE.md.
+Datos Correa (2026), Mendeley Data, versión 2, https://doi.org/10.17632/kxgrpy8sfp.2, CC BY 4.0. Código propio MIT. Consultar DATA_LICENSE.md. Documentación de modelos: https://www.statsmodels.org/stable/generated/statsmodels.miscmodels.ordinal_model.OrderedModel.html y https://scikit-learn.org/stable/common_pitfalls.html.
 
-## Referencias técnicas
-SciPy, correlación de Spearman: https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.spearmanr.html
-Statsmodels, definición del VIF: https://www.statsmodels.org/stable/generated/statsmodels.stats.outliers_influence.variance_inflation_factor.html
-El VIF se implementa con mínimos cuadrados mediante NumPy, sin dependencia de statsmodels.
-
-## Corrección de dirección de las escalas
-Consultar ESCALAS.md y auditoria_recodificacion_escalas.csv. Esta versión sustituye el paquete anterior: tres columnas conservan las respuestas originales y las tres columnas analíticas usan 6 - x. La base preparada ahora contiene 33 columnas, sin reincorporar campos personales excluidos.
+## Publicación
+Paquete preparado para v0.2. Su creación no implica que la etiqueta ya se haya publicado. Seguir GUIA_ACTUALIZACION.md y retirar los microdatos de la rama y revisar versiones históricas antes de compartir.
