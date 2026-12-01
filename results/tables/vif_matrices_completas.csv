@@ -1,0 +1,12 @@
+﻿modelo,variable,vif
+M1,satisfaccion_programa,1.4565359644975526
+M1,satisfaccion_docencia,1.3471635915442797
+M1,dedicacion_estudio,1.1418412148366028
+M1,oportunidades_laborales,1.1637227456491046
+M2,satisfaccion_programa,1.4657437304000065
+M2,satisfaccion_docencia,1.3495418057772663
+M2,dedicacion_estudio,1.1511020020213156
+M2,oportunidades_laborales,1.185511641378117
+M2,primera_generacion_si,1.0124077318362794
+M2,vivienda_arrendada,1.0203565100664647
+M2,ayuda_financiera_si,1.0366188873903694

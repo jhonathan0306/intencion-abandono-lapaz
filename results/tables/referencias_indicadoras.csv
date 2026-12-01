@@ -1,0 +1,4 @@
+﻿variable,formula,referencia,justificacion
+primera_generacion_si,1 si primera_generacion = Sí; 0 en otro caso,No,Primera generación familiar universitaria
+vivienda_arrendada,1 si vivienda = arrendada; 0 en otro caso,Familiar o propia,Condición residencial
+ayuda_financiera_si,1 si ayuda_financiera = Sí; 0 en otro caso,No,Recepción de apoyo económico

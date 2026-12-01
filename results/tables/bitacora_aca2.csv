@@ -1,0 +1,9 @@
+fecha,tema,decision,justificacion
+2026-11-30,Protocolo ACA2,"Batería auxiliar con 5 categorías, sin redefinir abandono","Cumplir guía; muestra ya explorada, alcance interno"
+2026-11-30,Privacidad,Excluir data/raw y data/processed del paquete,Reducir redistribución de microdatos
+2026-11-30,Referencia,No / Familiar o propia / No,Indicadores fijos M2
+2026-11-30,Diagnóstico,Wald de logits acumulativos con sandwich por participante,Incorpora dependencia entre umbrales
+2026-11-30,Búsqueda,"4 configuraciones, 3 pliegues internos, 5×2 externos",Presupuesto común; referencia fija exenta
+2026-11-30,Selección,Información mutua 7 de 9 dentro de Pipeline,Evitar fuga en selección
+2026-11-30,Ablación,Retirar ingeniería y selección en el modelo elegido por CV,Comparación pareada; mismo presupuesto
+2026-11-30,Convergencia,Conservar advertencias MLP,No ocultar ajustes que alcanzaron máximo de iteraciones

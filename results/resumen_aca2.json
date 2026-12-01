@@ -1,0 +1,18 @@
+{
+  "seed": 20261024,
+  "n": 333,
+  "best_by_cv": {
+    "personal": "Arbol",
+    "socioeconomica": "Logistica",
+    "academica": "Logistica"
+  },
+  "source_sha256": "72d788f9e3a20b4923e9be5ca2edc1907ee006e7d0a7cac0b0cd4c551e766d5f",
+  "notas": [
+    "Prueba interna posterior a exploración ACA1; no validación externa",
+    "AIC y loglik no aplican a clasificadores sin verosimilitud paramétrica comparable",
+    "Sin fechas longitudinales; no rezagos, LSTM ni GRU",
+    "Sin SMOTE ni balanceo; estrategia uniforme, F1 macro como métrica principal",
+    "4 configuraciones por modelo entrenable; línea base fija exenta",
+    "No serialización pública de modelos entrenados ni microdatos"
+  ]
+}

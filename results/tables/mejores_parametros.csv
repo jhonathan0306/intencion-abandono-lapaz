@@ -1,0 +1,28 @@
+﻿dimension,modelo,mejores_parametros,f1_interno
+personal,Ingenuo,{},0.10278719397363466
+personal,Logistica,"{""clf__C"": 30}",0.17850062423153154
+personal,L1,"{""clf__C"": 30}",0.17850062423153154
+personal,KNN,"{""clf__n_neighbors"": 11}",0.1973933651553623
+personal,SVM,"{""clf__C"": 10}",0.229735582376412
+personal,Arbol,"{""clf__max_depth"": 8}",0.20564702466202509
+personal,RandomForest,"{""clf__max_depth"": 6}",0.1974812924098337
+personal,XGBoost,"{""clf__reg_lambda"": 0.1}",0.18730976869272428
+personal,MLP,"{""clf__alpha"": 1}",0.19275051702181556
+socioeconomica,Ingenuo,{},0.09943024000850521
+socioeconomica,Logistica,"{""clf__C"": 3}",0.1918943178556413
+socioeconomica,L1,"{""clf__C"": 3}",0.1925105879783299
+socioeconomica,KNN,"{""clf__n_neighbors"": 5}",0.17284366565632012
+socioeconomica,SVM,"{""clf__C"": 100}",0.21890049836408743
+socioeconomica,Arbol,"{""clf__max_depth"": 8}",0.18358626520442825
+socioeconomica,RandomForest,"{""clf__max_depth"": null}",0.21094918492930012
+socioeconomica,XGBoost,"{""clf__reg_lambda"": 10}",0.16439411303484885
+socioeconomica,MLP,"{""clf__alpha"": 0.001}",0.24039602183304135
+academica,Ingenuo,{},0.11320919660809513
+academica,Logistica,"{""clf__C"": 3}",0.263331934663204
+academica,L1,"{""clf__C"": 30}",0.263331934663204
+academica,KNN,"{""clf__n_neighbors"": 11}",0.23948177799792128
+academica,SVM,"{""clf__C"": 1}",0.22324252911566478
+academica,Arbol,"{""clf__max_depth"": 5}",0.22363510124176958
+academica,RandomForest,"{""clf__max_depth"": 6}",0.23402749743477833
+academica,XGBoost,"{""clf__reg_lambda"": 1}",0.2550175019105483
+academica,MLP,"{""clf__alpha"": 0.01}",0.258386738745401
