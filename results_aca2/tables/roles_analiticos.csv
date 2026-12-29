@@ -1,0 +1,34 @@
+variable,rol_analitico
+genero,Descripción o sensibilidad; fuera de M1 y M2
+estado_civil,Descripción o sensibilidad; fuera de M1 y M2
+programa,Descripción o sensibilidad; fuera de M1 y M2
+primera_generacion,Predictor categórico M2
+transporte,Descripción o sensibilidad; fuera de M1 y M2
+apoyo_ambiente_familiar,Descripción o sensibilidad; fuera de M1 y M2
+importancia_apoyo_familiar,Descripción o sensibilidad; fuera de M1 y M2
+intencion_personal,Resultado ordinal
+desafios,Descripción o sensibilidad; fuera de M1 y M2
+factores_personales_continuar,Descripción o sensibilidad; fuera de M1 y M2
+factores_personales_abandonar,Descripción o sensibilidad; fuera de M1 y M2
+vivienda,Predictor categórico M2
+ayuda_financiera,Predictor categórico M2
+intencion_socioeconomica,Resultado ordinal
+factores_socioeconomicos_continuar,Descripción o sensibilidad; fuera de M1 y M2
+factores_socioeconomicos_abandonar,Descripción o sensibilidad; fuera de M1 y M2
+naturaleza_colegio,Descripción o sensibilidad; fuera de M1 y M2
+jornada_colegio,Descripción o sensibilidad; fuera de M1 y M2
+satisfaccion_programa,Predictor M1 y M2
+satisfaccion_induccion,Descripción o sensibilidad; fuera de M1 y M2
+satisfaccion_docencia,Predictor M1 y M2
+dedicacion_estudio,Predictor M1 y M2
+oportunidades_laborales,Predictor M1 y M2
+intencion_academica,Resultado ordinal
+factores_academicos_continuar,Descripción o sensibilidad; fuera de M1 y M2
+factores_academicos_abandonar,Descripción o sensibilidad; fuera de M1 y M2
+busqueda_ayuda,Descripción o sensibilidad; fuera de M1 y M2
+grupo_edad,Descripción o sensibilidad; fuera de M1 y M2
+intencion_personal_original,Auditoría de escala; excluida del modelo
+intencion_socioeconomica_original,Auditoría de escala; excluida del modelo
+intencion_academica_original,Auditoría de escala; excluida del modelo
+estrato_grupo,Descripción o sensibilidad; fuera de M1 y M2
+pesos_suman_100,Control de calidad
