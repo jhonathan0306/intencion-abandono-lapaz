@@ -1,0 +1,6 @@
+data/raw/*
+data/processed/*
+private/
+__pycache__/
+*.zip
+.ipynb_checkpoints/

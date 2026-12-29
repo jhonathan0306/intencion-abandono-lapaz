@@ -1,7 +1,9 @@
-# Ejecuta las celdas del cuaderno desde la carpeta del proyecto.
-import json
 from pathlib import Path
-nb=json.loads(Path('notebooks/ACA1_Holguin_Rivera.ipynb').read_text(encoding='utf-8'))
+import json
+nb=json.loads(Path('notebooks/ACA1_Holguin_Rivera.ipynb').read_text())
 ns={'__name__':'__main__'}
 for cell in nb['cells']:
-    if cell['cell_type']=='code': exec(compile(cell['source'],'ACA1','exec'),ns)
+    if cell['cell_type']!='code':continue
+    source=''.join(cell['source'])
+    if 'files.download' in source:continue
+    exec(compile(source,'ACA1','exec'),ns)
