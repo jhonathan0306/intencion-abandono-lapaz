@@ -1,1 +1,1 @@
-No se entrenan modelos predictivos en esta ruta descriptiva del ACA 1.
+Los modelos y sus limitaciones para el cierre del ACA 3 se describen en la ficha del modelo⁠. Los scripts de entrenamiento y evaluación están en la raíz del repositorio y los resultados en la carpeta results
