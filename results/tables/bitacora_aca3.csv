@@ -1,0 +1,11 @@
+decision,criterio,evidencia,fecha
+Semilla y fuente,Mantener 20261024 y SHA-256 del ZIP del ACA 1.,source_manifest.json,2026-12-28
+Selección del modelo,Conservar árbol personal y logística socioeconómica y académica elegidos por CV del ACA 2.,reproduccion_aca2.csv,2026-12-28
+Comparación estadística,"36 pares por dimensión, Wilcoxon-Holm exploratorio y t corregida como sensibilidad.",comparaciones_pareadas.csv,2026-12-28
+Bootstrap de prueba,"10 000 remuestras de personas, modelo fijo, cinco etiquetas y diferencia pareada.",intervalos_prueba.csv,2026-12-28
+Bootstrap ordinal,"1000 intentos por dimensión y especificación, fallos explícitos.",bootstrap_ordinal_ejecucion.csv,2026-12-28
+Ablación,Tres variantes además del completo; mismos diez pliegues y búsqueda interna.,ablacion.csv,2026-12-28
+SHAP,"Exacto sobre siete entradas originales, fondo de desarrollo n=40 y salida P(nivel 4 o 5).",shap_importancia.csv,2026-12-28
+Errores prácticos,"Agrupación post hoc de categorías argmax 4-5, sin umbral validado de intervención.",lectura_matrices.csv,2026-12-28
+Privacidad,"Excluir fuente, predicciones, índices y réplicas por fila de la distribución pública.",README.md,2026-12-28
+Publicación,Preparar v1.0 sin afirmar que ya está publicada.,GUIA_PUBLICACION_v1.0.md,2026-12-28

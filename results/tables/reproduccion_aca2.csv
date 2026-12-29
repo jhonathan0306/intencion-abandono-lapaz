@@ -1,0 +1,4 @@
+﻿dimension,matriz_identica,f1_recreado,parametros,n_prueba
+personal,True,0.1871345029239766,"{""clf__max_depth"": 8}",67
+socioeconomica,True,0.17424501424501426,"{""clf__C"": 3}",67
+academica,True,0.19009287925696594,"{""clf__C"": 3}",67

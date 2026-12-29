@@ -1,0 +1,33 @@
+numero,criterio,evidencia,estado
+1,"Título, institución y periodo",Documento,Incorporado en paquete
+2,Autor y director confirmados,Portada,Incorporado en paquete
+3,Línea de profundización,Inteligencia Artificial,Incorporado en paquete
+4,Pregunta y objetivos,Secciones 1 y 2,Incorporado en paquete
+5,Diseño observacional y transversal,Sección 6,Incorporado en paquete
+6,Unidad de análisis y muestra,333 respuestas,Incorporado en paquete
+7,Origen y licencia de los datos,source_manifest.json y DATA_LICENSE.md,Incorporado en paquete
+8,Hash de la fuente,source_manifest.json,Incorporado en paquete
+9,Diccionarios y roles,Anexos A y B,Incorporado en paquete
+10,Controles ETL,ACA 1 preservado,Incorporado en paquete
+11,Sentido de las escalas,ESCALAS.md,Incorporado en paquete
+12,Tratamiento de ponderaciones,Análisis de sensibilidad ACA 1,Incorporado en paquete
+13,Separación de desarrollo y prueba,266/67 por dimensión,Incorporado en paquete
+14,Exploración previa declarada,Amenazas a la validez,Incorporado en paquete
+15,Prevención de fuga por tubería,Selección y escala dentro de pliegues,Incorporado en paquete
+16,Presupuesto de hiperparámetros,Cuatro configuraciones y CV interna,Incorporado en paquete
+17,Línea base explícita,Ingenuo,Incorporado en paquete
+18,Métrica principal,F1 macro de cinco etiquetas,Incorporado en paquete
+19,Métricas por partición,metricas_por_particion.csv,Incorporado en paquete
+20,Comparación y multiplicidad,comparaciones_pareadas.csv,Incorporado en paquete
+21,Dependencia entre pliegues,t corregida e interpretación exploratoria,Incorporado en paquete
+22,IC de modelo y base,intervalos_prueba.csv,Incorporado en paquete
+23,Ablación con tres variantes,ablacion.csv,Incorporado en paquete
+24,Diagnósticos ordinales,odds_proporcionales_multiplicidad.csv,Incorporado en paquete
+25,Remuestreo y fallos,bootstrap_ordinal_ejecucion.csv,Incorporado en paquete
+26,Explicabilidad global,shap_importancia.csv,Incorporado en paquete
+27,Dependencias y casos,shap_dependencia_agregada.csv y shap_casos.csv,Incorporado en paquete
+28,Errores con sentido educativo,lectura_matrices.csv,Incorporado en paquete
+29,Discusión con estudios externos,Sección 8.15,Incorporado en paquete
+30,Límites de uso y ficha,models/model_card.md,Incorporado en paquete
+31,Reproducción y entorno,README y requirements,Incorporado en paquete
+32,Publicación y declaración IA,Revisión final del autor y v1.0 pendientes,Revisión final del autor

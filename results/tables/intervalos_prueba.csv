@@ -1,0 +1,10 @@
+﻿dimension,modelo,f1_macro,ic95_inf,ic95_sup,B,metodo
+personal,Arbol,0.1871345029239766,0.10284535852833421,0.26963393524547924,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+personal,Ingenuo,0.10222222222222221,0.07710843373493977,0.12653061224489798,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+personal,Diferencia,0.08491228070175438,-0.00011301883211308342,0.1701834623395553,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+socioeconomica,Logistica,0.17424501424501426,0.10947358452950558,0.2410568944355022,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+socioeconomica,Ingenuo,0.09887640449438202,0.07317073170731707,0.12371134020618557,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+socioeconomica,Diferencia,0.07536860975063224,0.012417734218243558,0.14124481495548435,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+academica,Logistica,0.19009287925696594,0.13555270092226615,0.23854556707660157,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+academica,Ingenuo,0.1118279569892473,0.08470588235294117,0.13465346534653466,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
+academica,Diferencia,0.07826492226771864,0.024055311065982292,0.1273893670966048,10000,percentil por personas en prueba interna; modelo fijo; cinco etiquetas fijas
